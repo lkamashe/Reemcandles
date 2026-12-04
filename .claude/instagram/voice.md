@@ -48,6 +48,10 @@ STATUS: DRAFT, waiting for Ali's approval.
    light and simple so the video tool pronounces it right: at most 6 to 7 lines
    per 15 s, each 2 to 4 short words, everyday words, NO ج and NO ق. Always add a
    small table of safer replacement words. Focus on the dialogue first.
+15. DIALOGUE EDITS BY ALI (4 Dec 2026): Ali rewrites lines himself when they sound
+   unnatural; his wording wins, even if it has ج or ق. Keep his exact words and add a
+   fallback word without ج/ق for each such line. Make the last line a punchline that
+   throws a line from the start back at the character (e.g. "ولا شي").
 
 The full brand rules live in `brand.md` next to this file. Read both before
 writing anything. When this file and `brand.md` disagree, `brand.md` wins.
