@@ -52,6 +52,11 @@ STATUS: DRAFT, waiting for Ali's approval.
    unnatural; his wording wins, even if it has ج or ق. Keep his exact words and add a
    fallback word without ج/ق for each such line. Make the last line a punchline that
    throws a line from the start back at the character (e.g. "ولا شي").
+16. PRODUCT FACTS IN DIALOGUE (Ali, 6 Dec 2026): never recite facts like a brochure
+   and never invent odd phrases (e.g. "البيت صار بيت" made Ali laugh). Facts must
+   come out of natural questions and reactions between friends, in everyday
+   Lebanese. Prefer a funny ending that calls back a word from the start. Put the
+   delivery line and any "order" line on the end card, not in the dialogue.
 
 The full brand rules live in `brand.md` next to this file. Read both before
 writing anything. When this file and `brand.md` disagree, `brand.md` wins.
