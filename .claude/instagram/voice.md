@@ -57,6 +57,9 @@ STATUS: DRAFT, waiting for Ali's approval.
    come out of natural questions and reactions between friends, in everyday
    Lebanese. Prefer a funny ending that calls back a word from the start. Put the
    delivery line and any "order" line on the end card, not in the dialogue.
+17. CAST (Ali, 6 Dec 2026): NEVER two women (or two girls) in a scene. Always one
+   woman and one man (siblings, friends, couple, mother and son, tita and
+   grandson...). Reuse existing boards (brother, sister, rooms) when possible.
 
 The full brand rules live in `brand.md` next to this file. Read both before
 writing anything. When this file and `brand.md` disagree, `brand.md` wins.
