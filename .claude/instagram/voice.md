@@ -60,6 +60,10 @@ STATUS: DRAFT, waiting for Ali's approval.
 17. CAST (Ali, 6 Dec 2026): NEVER two women (or two girls) in a scene. Always one
    woman and one man (siblings, friends, couple, mother and son, tita and
    grandson...). Reuse existing boards (brother, sister, rooms) when possible.
+18. CLEAR STORY (Ali, 9 Dec 2026): the story must be understood in the first 5
+   seconds and be one sentence long (a clear problem and a clear solution). If
+   the premise needs explaining, or the logic is weak, drop it. Check before
+   sending: can Ali retell it in one line?
 
 The full brand rules live in `brand.md` next to this file. Read both before
 writing anything. When this file and `brand.md` disagree, `brand.md` wins.
