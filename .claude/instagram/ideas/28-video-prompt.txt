@@ -1,0 +1,49 @@
+برومبت فيديو ريل «اصحى! آخر السنة» — 15 ثانية (مقطع واحد)
+
+━━ شو ترفع مع البرومبت (بهالترتيب) ━━
+Image 1 = الصورة الأولى (الصالون، هو نايم، إيدها عكتفه، العلبة مسكّرة) — هي أول فريم
+Image 2 = لوحة الأخ
+Image 3 = لوحة الأخت
+Image 4 = لوحة الصالون
+Image 5 = لوحة العلبة (الأشكال كلها: من فوق، من قدام، مفتوحة)
+Image 6 = صورة/لوحة شمعة الملاك
+ما ترفع صورة الشمعة تحت أنفه (الثانية) لأنه لوغو العلبة فيها طلع مشوّه، وما بدنا الأداة تنسخه. وآخر فريم مكتوب بالنص (والصورة 3 تبعك بتتحط كآخر فريم إذا أداتك بتدعم).
+
+━━ البرومبت ━━
+Create a 15 second vertical 9:16 cinematic video, photorealistic, natural motion, 24 fps. Two characters speak in Lebanese Arabic, with clear natural voices and accurate lip sync. Use ONLY the exact spoken lines written below in quotes, word for word, in Lebanese Arabic dialect. Do not translate them, do not add any other words, no narrator, no music, no text or subtitles on screen.
+
+REFERENCES: Image 1 is the exact first frame of this video: start exactly from it. Image 2 is the man: exact face, hair, short beard, navy sweater, grey trousers. Image 3 is the woman: exact face, long dark hair, cream cable knit cardigan over a simple black dress. Image 4 is the exact living room. Image 5 shows the exact gift box from the top, the front and open. Use the box exactly as shown. Image 6 shows the exact candle. Use the candle exactly as shown.
+
+START: The living room at night, warm lamp light. The man is asleep on the beige sofa on the left, his head tilted back against the cushion, eyes closed, wearing a small cream and gold cone party hat, 15 cm high, held on by a thin elastic under his chin, sitting on top of his head. The woman stands on the right bending toward him, her right hand on his shoulder. On the round travertine coffee table, 60 cm in diameter and 40 cm high, the box lies closed and flat, with two glasses of juice and a glass of water. The wall clock, 30 cm in diameter, shows 11:59. The window behind the sofa shows the dark city night with no fireworks.
+
+CHARACTERS: The man is a Lebanese man around 30, playful, sleepy, with a warm male voice. The woman is a Lebanese woman around 28, cheerful and mischievous, with a bright warm voice. Both keep the same face, hair and clothes in every frame. Natural expressions, mouths clearly visible when they speak.
+
+OBJECT SPEC, THE BOX: a LOW, FLAT, wide drawer box, 22 cm long, 15 cm wide and 10 cm high, matte dark olive, no lid. It ALWAYS lies flat on the table, never upright, never taller, never bigger. The gold foil emblem with the gazelle and laurel branches, the word reem and the words HAND MADE CANDLES is on the flat 22 x 15 cm TOP face only. The drawer front (the 15 x 10 cm face) has the gold script words Made with love and one olive pull tab loop. The drawer slides out along the 22 cm length toward the camera. THE LOGO STAYS EXACTLY AS IN IMAGE 5: same circle, same gazelle, same lettering, never redrawn, mirrored, moved or changed, no extra or missing letters. Box states: closed from 0 to 4.0 seconds; drawer pulled out 12 cm from 4.0 seconds until the end.
+
+OBJECT SPEC, THE CANDLE: the white ivory angel figure candle exactly as in Image 6, about 15 cm tall (Ali: confirm size), standing angel with folded wings and praying hands, a small wick at the top of the head. It is UNLIT for the whole video, no flame and no smoke. Inside the drawer it lies on its back on ivory crinkle paper, head toward the camera. After 5.4 seconds the woman holds it upright with both hands: the right hand under the base, the left hand around the middle of the body, the candle vertical, the face of the angel toward the man.
+
+SHOT BY SHOT, one continuous take, no cuts:
+0.0 to 2.0 s: The woman gently shakes the man's shoulder and says loudly and playfully in Lebanese Arabic: "اصحى! آخر السنة!" (starts at 0.2 s). He does not open his eyes.
+2.0 to 3.8 s: The man frowns lazily, eyes still closed, shifts his head on the cushion, the party hat tilts. He mumbles in Lebanese Arabic: "خمس ثواني بعد."
+3.8 to 6.5 s: The woman smiles mischievously. She steps to the right side of the coffee table, grips the olive pull tab with her right thumb and index finger and slides the drawer out 12 cm toward the camera. She says in Lebanese Arabic, with a sly smile: "معي شي بيصحّيك." (starts at 4.0 s). At 5.4 s she lifts the candle out of the drawer with both hands, upright, the box stays flat on the table and the emblem on the top face stays visible.
+6.5 to 9.5 s: She steps to the sofa and bends toward the man. She holds the candle with both hands 20 cm below his nose, level with his chin, never touching his face. The camera pushes in slowly by 25 cm toward the candle and both faces. The man, eyes still closed, breathes in through his nose and a small smile spreads on his face. He says in Lebanese Arabic, dreamy: "شو هالريحة؟ أحلى من النوم!" (starts at 7.2 s).
+9.5 to 11.0 s: The woman looks at him proudly and says in Lebanese Arabic: "من غراس." (starts at 9.7 s).
+11.0 to 13.0 s: The man opens his eyes wide, suddenly awake, and sits up straight on the sofa, the party hat sliding tilted on his head. He says in Lebanese Arabic, surprised and laughing: "صحيت. صحيت!" (starts at 11.2 s).
+13.0 to 15.0 s: The wall clock now shows 12:00. Through the big window, soft blurred far away fireworks in blue and gold light up the night sky and cast a faint colored glow into the room. The camera pulls back slightly. Both laugh. The woman, holding the unlit candle at chest height, says in Lebanese Arabic, warmly: "كل عام وإنت بخير." (starts at 13.2 s).
+
+END FRAME: The man sits upright on the sofa laughing, the party hat tilted on his head. The woman stands beside him on the right holding the unlit angel candle in her right hand at chest height. The box lies flat and open on the coffee table, drawer pulled out 12 cm, the gold emblem visible on its top. Blurred colorful fireworks in the window, the clock at 12:00, the room warmly lit.
+
+CAMERA AND FRAMING: Vertical 9:16, stable tripod, medium wide shot from the front, camera height 110 cm, 15 degrees to the right, eye level, both faces always visible. A slow push in of 25 cm from 6.5 to 9.5 s, then a slow pull back from 13 s. Space at the top of the frame for text added later.
+
+LIGHTING: Warm lamp light all through. In the last 2 seconds a soft blue and gold colored glow from the far fireworks, never bright, never inside the room.
+
+SOUND: Natural sound plus the spoken lines only: the sofa cushion, the shake of the shoulder, the slide of the drawer, the rustle of the paper, a soft laugh, a quiet clock tick, and in the last 2 seconds far away muffled fireworks. Voices clear and natural, in Lebanese Arabic. No music.
+
+STRICT RULES: Speak only the seven lines written above, exactly as written, in Lebanese Arabic, and nobody speaks over another. The man speaks the lines at 2.0, 7.2 and 11.2 seconds, the woman at 0.2, 4.0, 9.7 and 13.2 seconds. The box is always low, flat and lying down, 22 x 15 x 10 cm. Never change or redraw the logo or any letter on the box; the emblem stays on the top face only. The candle is always the white angel figure of Image 6, always unlit, no flame, no smoke. The candle never touches his face. The party hat stays on his head. The room, the characters and the clothes never change. The fireworks stay far outside the window. Do not show cigarettes, smoke or vaping. No text on screen, no subtitles, no extra logos, no extra people, no animals. Keep all motion realistic, nothing floating, nothing morphing.
+
+━━ ملاحظات للمراجعة بعد التوليد (8 فريم بالثانية) ━━
+- العلبة بتفتح بالثانية 4: شوف إنه الدرج بيطلع لقدام وإنه اللوغو عالوجه ما تغيّر.
+- الشمعة مطفية وما بتلمس وجهه.
+- القبعة عراسه بكل الفريمات.
+- الساعة بتنتقل من 11:59 لـ 12:00 قبل ثانية 13.
+- بالمونتاج: شاشة النهاية 2.5 ثانية بعد الـ 15.
